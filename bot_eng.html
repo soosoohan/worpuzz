@@ -69,15 +69,28 @@
     color: #EF0;
     white-space: nowrap;
 }
-
-.back-button { 
+.back-button {
+  flex: 0 0 44px;      /* 늘어나지도 줄어들지도 않게 고정 */
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  max-width: 44px;
+  margin: 0;           /* 툴바 padding과 겹치지 않게 */
+  padding: 0;
+  box-sizing: border-box;
   display: flex;
-  margin-left: 15px;
-  width: 44px; height: 44px; padding: 0; font-size: 1.8em; 
-  font-weight: bold; 
-    background-color: #CFF9FF;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8em;
+  font-weight: bold;
+  background-color: #CFF9FF;
   color: #145454;
-  border-radius: 12px; border: none; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;z-index: 100;}
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  z-index: 100;
+}
 .back-button:hover {
     background-color: #1baf8f;
     color: #fff;
